@@ -1,0 +1,137 @@
+/*
+  Name: Xinyi Hu
+  Repo: https://github.com/xinyixih/cse134-hw3
+*/
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #4a2c0a;
+
+    line-height: 1.6;
+    background-color: #fff8e1;
+
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* ---------- Basic selectors ---------- */
+h1 {
+    font-size: 2.5rem;
+    color: #e65100;
+
+    border-bottom: 4px solid #ffb300;
+    padding-bottom: 0.25rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    color: #bf360c;;
+}
+
+.latin {
+    font-style: italic;
+}
+
+#warning {
+    background-color: #ffe082;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+}
+
+/* ---------- Definition list ---------- */
+dt {
+    font-weight: bold;
+    color: #bf360c;
+    margin-top: 1rem;
+}
+
+dd {
+    margin-left: 1.5rem;
+}
+
+/* ---------- Blockquote box model ---------- */
+blockquote {
+    border: 3px dashed #ffb300;
+    margin: 2rem 1.5rem;
+    padding: 1rem 1.5rem;
+
+    border-radius: 10px;
+}
+
+blockquote p {
+    font-size: 1.25rem;
+    font-style: italic;
+    margin: 0 0 0.5rem;
+}
+
+/* ---------- Form ---------- */
+fieldset {
+    border: 2px solid #ffb300;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+input[type="text"] {
+    padding: 0.4rem;
+    border: 2px solid #ffb300;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    padding: 0.4rem 1rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #bf360c;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8d2a07;
+}
+
+/* ---------- Links: hover and focus ---------- */
+a {
+    color: #bf360c;
+}
+
+a:hover {
+    color: #7a2400;
+    background-color: #fff3c4;
+    text-decoration: underline wavy;
+}
+
+a:focus,
+input:focus,
+button:focus {
+    outline: 3px solid #bf360c;
+    outline-offset: 2px;
+}
+
+/* ---------- Footer ---------- */
+body>footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 2px solid #ffb300;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Cascade: both rules use the selector `header p`, so they have equal
+   specificity. When these two cascade, the browser
+   uses source order, so the second rule wins and the paragraph
+   is colored #8d5a1a. */
+header p {
+    color: #18a589;
+}
+
+header p {
+    color: #8d5a1a;
+}
