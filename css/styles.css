@@ -69,15 +69,15 @@ h1 {
 }
 
 h2 {
-    font-size: 1.0rem; /* 0.875rem */
-    letter-spacing: 0.3em; /* 0.2 */
+    font-size: 1.25rem;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--color-muted);
     font-weight: 500;
 }
 
 h3 {
-    font-size: 1.5rem;
+    font-size: 1.125rem;
     font-weight: 400;
 }
 
@@ -261,7 +261,7 @@ button:hover {
    background: var(--color-text);
 }
 
-a:focus, button:focus, input:focus, textarea:focus {
+a:focus, button:focus, input:focus, textarea:focus, iframe:focus {
     outline: 2px solid var(--color-accent);
 }
 
