@@ -151,7 +151,7 @@ section[aria-labelledby="intro-heading"] {
 
 footer {
     border-top: var(--glass-border);
-    padding: var((--space-lg));
+    padding: var(--space-lg);
     font-size: 0.8rem;
     color: var(--color-muted);
     text-align: center;
@@ -245,6 +245,9 @@ input[type="text"], input[type="email"], textarea {
     border: var(--glass-border);
     border-radius: var(--radius);
 }
+
+iframe { max-width: 100%; }
+
 /* Descendant: shapes inside the contact heading icon */
 h2 svg rect, h2 svg polyline { 
     stroke: var(--color-muted); 
@@ -281,7 +284,7 @@ a:focus, button:focus, input:focus, textarea:focus {
         font-size: 0.8rem;
         
         flex-wrap: wrap;
-        justify-content: content;
+        justify-content: center;
     }
     main, footer { 
         padding: 0 var(--space);
