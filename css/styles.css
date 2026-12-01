@@ -166,7 +166,6 @@ hr {
 
 /* Descendant combinator: project titles inside cards */
 article h3 {
-    font-size: 1.25rem;
     text-transform: uppercase;
     letter-spacing: 0.15em;
     margin-top: var(--space);

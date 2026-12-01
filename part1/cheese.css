@@ -125,7 +125,7 @@ body>footer {
 }
 
 /* Cascade: both rules use the selector `header p`, so they have equal
-   specificity, neither uses !important,. When these two cascade, the browser
+   specificity, neither uses !important. When these two cascade, the browser
    uses source order, so the second rule wins and the paragraph
    is colored #8d5a1a. */
 header p {
